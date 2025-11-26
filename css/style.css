@@ -1,0 +1,347 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+/* !==================> Global Variables  */
+:root {
+  --main-color: #e65f78;
+}
+/* ?==================> Global Rules  */
+body {
+  font-family: "Nunito Sans", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Montserrat", sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+.max-w-500 {
+  max-width: 500px;
+}
+.max-w-700 {
+  max-width: 700px;
+}
+.padding-section {
+  padding-block: 80px;
+}
+.main-color {
+  color: #e65f78;
+}
+.section-color{
+  background-color: #eee;
+}
+/* &==================> Navbar */
+.navbar-expand-lg .navbar-nav .nav-link{
+  color: #000;
+  position: relative;
+}
+.navbar-expand-lg .navbar-nav .nav-link::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  position: absolute;
+  background-color: #000;
+  bottom: 5px;
+  left: 10px;
+  transition: all 0.5s;
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover::after{
+  width: 70%;
+}
+nav ul li a{
+  position: relative;
+}
+
+.navbar .active::before {
+  visibility: visible;
+  width: 70%;
+}
+nav ul li a::before {
+  content: "";
+  position: absolute;
+  height: 2px;
+  bottom: 5px;
+  left: 10px;
+  width: 0;
+  background-color: var(--main-color);
+  visibility: hidden;
+  transition: all 0.3s ease-in-out 0s;
+}
+.navbar-nav .nav-link.active{
+  color: var(--main-color);
+}
+/* *==================> Home */
+header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../images/header-bg.jpg");
+  background-position: center center;
+  background-size: cover;
+}
+.btn-dounload {
+  border: #fff solid 1px;
+  color: #fff;
+  background-color: transparent;
+  /* border-radius: 50px; */
+  font-size: 20px;
+  transition: all 0.5s;
+}
+.btn-dounload:hover {
+  background-color: #fff;
+  color: #000;
+}
+.shape {
+  position: absolute;
+  width: 30px;
+  height: 60px;
+  border: #fff solid 1px;
+  bottom: 20px;
+  left: 50%;
+  border-radius: 20px;
+  transform: translateX(-50%);
+  animation: move infinite 1s;
+}
+.shape::after {
+  position: absolute;
+  content: "";
+  width: 3px;
+  height: 6px;
+  background-color: #fff;
+  bottom: 10px;
+  left: 50%;
+  border-radius: 20px;
+  transform: translateX(-50%);
+}
+@keyframes move {
+  0% {
+    bottom: 20px;
+  }
+  100% {
+    bottom: 5px;
+  }
+}
+header h1::after {
+  content: "|";
+  animation: header-animation 10s infinite;
+}
+@keyframes header-animation {
+  0% {
+    content: "|";
+  }
+  3% {
+    content: "D|";
+  }
+  5% {
+    content: "De|";
+  }
+  7% {
+    content: "Dev|";
+  }
+  10% {
+    content: "Deve|";
+  }
+  13% {
+    content: "Devel|";
+  }
+  15% {
+    content: "Develo|";
+  }
+  17% {
+    content: "Develop|";
+  }
+  20% {
+    content: "Developm|";
+  }
+  24% {
+    content: "Developme|";
+  }
+  25% {
+    content: "Developmen|";
+  }
+  27% {
+    content: "Development|";
+  }
+  30% {
+    content: "Development|";
+  }
+  32% {
+    content: "Developmen|";
+  }
+  35% {
+    content: "Developme|";
+  }
+  37% {
+    content: "Develop|";
+  }
+  40% {
+    content: "Develo|";
+  }
+  42% {
+    content: "Devel|";
+  }
+  45% {
+    content: "Deve|";
+  }
+  47% {
+    content: "Dev|";
+  }
+  50% {
+    content: "De|";
+  }
+  52% {
+    content: "Des|";
+  }
+  55% {
+    content: "Desi|";
+  }
+  57% {
+    content: "Desig|";
+  }
+  60% {
+    content: "Design|";
+  }
+  62% {
+    content: "Designe|";
+  }
+  65% {
+    content: "Designer|";
+  }
+  67% {
+    content: "Designer|";
+  }
+  70% {
+    content: "Designe|";
+  }
+  72% {
+    content: "Design|";
+  }
+  75% {
+    content: "Desig|";
+  }
+  77% {
+    content: "Desi|";
+  }
+  80% {
+    content: "Des|";
+  }
+  82% {
+    content: "De|";
+  }
+  85% {
+    content: "Dev|";
+  }
+  87% {
+    content: "Deve|";
+  }
+  90% {
+    content: "Devel|";
+  }
+  92% {
+    content: "Develo|";
+  }
+  95% {
+    content: "Develop|";
+  }
+  97% {
+    content: "Develope|";
+  }
+  100% {
+    content: "Developer|";
+  }
+}
+/* ==================> About */
+#about ul li {
+  width: 40px;
+  height: 40px;
+  margin-inline: 10px;
+  /* background-color: #e65f78; */
+  display: grid;
+  place-items: center center;
+  border: #ccc 1px solid;
+  border-radius: 50%;
+  transition: all 0.5s;
+}
+#about ul li:hover {
+  color: var(--main-color);
+  border: var(--main-color) 1px solid;
+}
+/* ?==================> Client */
+.carousel-indicators {
+  bottom: -30px;
+}
+.carousel-indicators [data-bs-target] {
+  width: 15px;
+  height: 8px;
+  border-radius: 10px;
+  background-color: var(--main-color);
+  border: none;
+}
+.carousel-indicators .active {
+  width: 30px;
+}
+/* !==================> Portfolio */
+.nav-pills .nav-link.active {
+  color: #fff;
+  background-color: var(--main-color);
+  border-radius: 30px;
+}
+.nav-pills .nav-link {
+  color: #000;
+  transition: all 1s;
+}
+#works figure figcaption{
+  background-color: rgba(0, 0, 0, 0.6);
+  transform: translateY(100%);
+  transition: all 0.5s;
+  opacity: 0;
+  color: #fff;
+}
+#works figure{
+  cursor: pointer;
+}
+#works figure:hover figcaption{
+  transform: translateY(-100%);
+  opacity: 1;
+}
+#works figure img{
+  transition: all 0.5s;
+}
+#works figure:hover img{
+  transform: scale(1.2);
+}
+/* &==================> Blog */
+/* ^==================> Contact */
+.form-control:focus{
+border: var(--main-color) 2px solid;
+}
+#contact .btn{
+  background-color: var(--main-color);
+  color: #fff;
+}
+/* !==================> Media queries */
+@media (max-width: 1399.98px) {
+}
+@media (max-width: 1199.98px) {
+}
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link.active::before {
+    content: none;
+
+  }
+
+  .navbar-expand-lg .navbar-nav .nav-link::after {
+    content: none;
+
+  }
+}
+@media (max-width: 767.98px) {
+}
+@media (max-width: 575.98px) {
+}
